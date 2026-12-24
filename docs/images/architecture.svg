@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Architecture: browser, Next.js route handlers, Supabase">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3a3a3"/></marker></defs>
+<rect width="960" height="520" rx="12" fill="#0a0a0a" stroke="#333333"/>
+<rect x="24" y="30" width="250" height="150" rx="8" fill="#171717" stroke="#333333"/>
+<text x="38" y="55" font-size="15" fill="#fafafa" text-anchor="start" font-weight="bold">Browser</text>
+<text x="38" y="77" font-size="12.5" fill="#a3a3a3" text-anchor="start">Next.js App Router, React 19</text>
+<text x="38" y="96" font-size="12.5" fill="#a3a3a3" text-anchor="start">shadcn/ui + Tailwind</text>
+<text x="38" y="115" font-size="12.5" fill="#a3a3a3" text-anchor="start">Client store (lib/store.tsx)</text>
+<text x="38" y="134" font-size="12.5" fill="#a3a3a3" text-anchor="start">Light / dark / system theme</text>
+<rect x="355" y="30" width="270" height="200" rx="8" fill="#171717" stroke="#333333"/>
+<text x="369" y="55" font-size="15" fill="#fafafa" text-anchor="start" font-weight="bold">Next.js route handlers</text>
+<text x="369" y="77" font-size="12.5" fill="#a3a3a3" text-anchor="start">app/api/*</text>
+<text x="369" y="96" font-size="12.5" fill="#a3a3a3" text-anchor="start">Session and role checks</text>
+<text x="369" y="115" font-size="12.5" fill="#a3a3a3" text-anchor="start">Disabled accounts rejected</text>
+<text x="369" y="134" font-size="12.5" fill="#a3a3a3" text-anchor="start">Zod validation</text>
+<text x="369" y="153" font-size="12.5" fill="#a3a3a3" text-anchor="start">Lead CRUD, claim, log touch</text>
+<text x="369" y="172" font-size="12.5" fill="#a3a3a3" text-anchor="start">CSV import and export</text>
+<text x="369" y="191" font-size="12.5" fill="#a3a3a3" text-anchor="start">Search, analytics, admin</text>
+<rect x="706" y="18" width="230" height="398" rx="8" fill="#0a0a0a" stroke="#333333" stroke-dasharray="5 4"/>
+<text x="720" y="40" font-size="13" fill="#a3a3a3" text-anchor="start" font-weight="bold">Supabase</text>
+<rect x="720" y="54" width="202" height="80" rx="8" fill="#171717" stroke="#333333"/>
+<text x="734" y="79" font-size="15" fill="#fafafa" text-anchor="start" font-weight="bold">Auth</text>
+<text x="734" y="101" font-size="12.5" fill="#a3a3a3" text-anchor="start">Email + password</text>
+<text x="734" y="120" font-size="12.5" fill="#a3a3a3" text-anchor="start">Cookie sessions</text>
+<rect x="720" y="152" width="202" height="150" rx="8" fill="#171717" stroke="#333333"/>
+<text x="734" y="177" font-size="15" fill="#fafafa" text-anchor="start" font-weight="bold">Postgres</text>
+<text x="734" y="199" font-size="12.5" fill="#a3a3a3" text-anchor="start">Row Level Security</text>
+<text x="734" y="218" font-size="12.5" fill="#a3a3a3" text-anchor="start">Triggers: normalise,</text>
+<text x="734" y="237" font-size="12.5" fill="#a3a3a3" text-anchor="start">audit log</text>
+<text x="734" y="256" font-size="12.5" fill="#a3a3a3" text-anchor="start">analytics_snapshot()</text>
+<rect x="720" y="320" width="202" height="80" rx="8" fill="#171717" stroke="#333333"/>
+<text x="734" y="345" font-size="15" fill="#fafafa" text-anchor="start" font-weight="bold">Storage</text>
+<text x="734" y="367" font-size="12.5" fill="#a3a3a3" text-anchor="start">org_assets (logos)</text>
+<text x="734" y="386" font-size="12.5" fill="#a3a3a3" text-anchor="start">lead_attachments</text>
+<path d="M276 92H353" fill="none" stroke="#a3a3a3" stroke-width="1.4" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="314" y="82" font-size="12" fill="#a3a3a3" text-anchor="middle">JSON</text>
+<path d="M627 92H718" fill="none" stroke="#a3a3a3" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="664" y="82" font-size="12" fill="#a3a3a3" text-anchor="middle">session</text>
+<path d="M627 190H718" fill="none" stroke="#a3a3a3" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="664" y="180" font-size="12" fill="#a3a3a3" text-anchor="middle">user JWT</text>
+<path d="M149 182V268H698V112H718" fill="none" stroke="#a3a3a3" stroke-width="1.4" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="160" y="260" font-size="12" fill="#a3a3a3" text-anchor="start">sign-in goes straight to Supabase Auth</text>
+<path d="M490 232V360H704" fill="none" stroke="#a3a3a3" stroke-width="1.4" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="500" y="322" font-size="12" fill="#a3a3a3" text-anchor="start">service role (server only):</text>
+<text x="500" y="340" font-size="12" fill="#a3a3a3" text-anchor="start">users, new tables, logo, branding</text>
+<rect x="24" y="388" width="420" height="108" rx="8" fill="#171717" stroke="#333333"/>
+<text x="38" y="413" font-size="15" fill="#fafafa" text-anchor="start" font-weight="bold">Command-line scripts</text>
+<text x="38" y="435" font-size="12.5" fill="#a3a3a3" text-anchor="start">scripts/seed.mjs: first organisation, admin, demo data</text>
+<text x="38" y="454" font-size="12.5" fill="#a3a3a3" text-anchor="start">scripts/scrape-to-crm.mjs: website list to New leads</text>
+<text x="38" y="473" font-size="12.5" fill="#a3a3a3" text-anchor="start">Both use the service role key</text>
+<path d="M446 460H821V418" fill="none" stroke="#a3a3a3" stroke-width="1.4" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="460" y="450" font-size="12" fill="#a3a3a3" text-anchor="start">service role</text>
+</svg>
